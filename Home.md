@@ -65,6 +65,9 @@ The output will be shown in "Execute" tab of CMS in "Reports and Logs" section w
 ## What results can you expect?
 
 This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook.<br/>
+**Focus of this Extension is:**
+* Generic Configuration Overview which includes Application name, System name, Version Name and Date, Log Location, Large Storage Area (LISA, LTSA) Location, Delivery Location and Deployment Location.
+* Some Queries which help on Inventory Validation, fetching the list of extensions, Dead Code delta for latest 2 snapshot(%), TQI Variation (in %), Transferabilty (in %), Efficiency (in %), Security (in %),Changeability (in %),Robustness (in %),Critical Violation Variation,Code Lines Variation (in %),Validation of Technology Wise LOC,Validation of database server name change,Validation of Added or Removed Technology,Excluded objects evolution,Validation of diagnostic stability,Excluded object in common objects,TWRI Check,Added and Lost Metrics check,Validation of analysis vs dashboard,AEFP/AETP ratio,Large SCC Group check,Artifact Coverage,Empty Txn Ratio,TFP to DFP Ratio etc. 
 
 <a name="Bat"></a>
 ## How to use Bat File
