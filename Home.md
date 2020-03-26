@@ -117,3 +117,5 @@ Points to check before using bat tool.
 - Initial publication
 #### Version 1.0.1
 - Updated validation checks
+#### Version 1.0.2
+- Modified Empty Trnx validation checks
