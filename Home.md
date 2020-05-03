@@ -12,30 +12,33 @@ Warning: The Extension described in this document is delivered as-is. This Exten
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
-- [How to use Bat File](#Bat) 
+- [How to use BAT script](#Bat) 
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
 
 ## **Introduction**
 
-The Validation Extension executes page displays the results for the application having been run automatically as part of the after_snapshot extensions. The detail of the validation check results and actions are shown and explained below. <br/>Once the validation results have been reviewed the "Delivery advice (by Consultant) can be selected "Ready for Delivery" or "Rework Required".
+The `FERV: Resultvalidation` extension generates an Excel report, accessible in Execution reports (in CAST MS or Console).    
+This report contains key information used to validate the analysis.    
+The details of the validation check results and actions are shown and explained below.    
+Once the validation results have been reviewed the "Delivery advice (by Consultant) can be selected "Ready for Delivery" or "Rework Required".
 
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-This extension should be used for an application which will be Onboarded/re-scanned through AIP Console.
+This extension should be used for an application which will be Onboarded/re-scanned through AIP Console.    
 
 <a name="Console"></a>
 ## AIP Console compatibility
-This extension is tested in AIP Console 1.14.x on AIP Core 8.3.x
+This extension has been tested with AIP Console 1.14.x and above, and AIP 8.3.6 and above.    
 
 
 <a name="SupportedDBMS"></a>
 ## Supported DBMS servers
-This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+This extension is compatible with the following DBMS servers (hosting the triplet):
 
-| CAST AIP release       | CSS | Oracle | Microsoft |
+| CAST AIP release       | CSS 2.0 or 3.0 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |   
 
@@ -47,14 +50,13 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP
 
 <a name="Operation"></a>
 ## Operation instructions
-Source preparation and analysis configuration instructions
-FP supported license key to be used.
+FP supported license key have to be used.   
 
-config.properties file is also available in the same folder which contains the threshold value for calculating the AEFP/AETP ratio. Please do not delete this it will impact or raise an error during snapshot.
+Configuration is possible thanks to `config.properties` file is also available in the same folder which contains the threshold value for calculating the AEFP/AETP ratio. Please do not delete this it will impact or raise an error during snapshot.
 
 <a name="Analysis"></a>
 ### Analysis processing
-The extension will work after snapshot level (after all analyzers).
+The extension will work in after_snapshot extension point.
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
@@ -63,8 +65,8 @@ The output will be shown in AIP Console -> Details Page under reports section or
 <a name="expect"></a>
 ## What results can you expect?
 
-This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook.<br/>
-**Focus of this Extension is:**
+This extension contains a set of queries which will be run against the 3 schemas of an application and the output will be delivered in the form of Excel Workbook.<br/>
+**Focus of this extension is:**
 The output Excel consists of Summary report for below indicators and the detail reports for few checks: 
 * Dead Code delta for latest 2 snapshots (in %) : Provides the delta (in percentage) of dead code between two latest snapshots. The check will be passed if delta is less than 5% else failed.
 * TQI Variation (in %): Provides the variation (in percentage) of TQI (Total Quality Index) between two latest snapshots. The check will be passed if delta is in between +-5% else failed.
@@ -94,12 +96,12 @@ The output Excel consists of Summary report for below indicators and the detail 
  
 
 <a name="Bat"></a>
-## How to use Bat File
-If we forgot to use the extension during analysis/snapshot time, in that situation we can use the bat tool to get the same output.
-Points to check before using bat tool.
-1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.ResultValidation".
-2. In this folder "onboarding.bat" file available. 
-3. Right click and open in notepad++.
+## How to use the BAT script
+If we forgot to use the extension during analysis/snapshot time, in that situation we can use the BAT script to get the same output.
+Points to check before using BAT script.
+1. BAT script will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.ResultValidation".
+2. In this folder "onboarding.bat" file is available. 
+3. Right click and open in Notepad++.
 4. Provide the required details and then execute it.
 5. In the same folder config.properties file is also available which contains the threshold value for calculating the AEFP/AETP ratio. Please do not delete this it will impact or raise an error during snapshot.
 
