@@ -144,3 +144,13 @@ Note that there is also a file names config.properties. It defines the threshold
 
 #### Version 1.0.3
 - Modified validation checks and added the disable mailing functionality 
+
+
+#### Version 1.0.4
+- Added below validation checks also and removed the details report for the check Artifact Coverage due to consuming more time.
+* Technology wise LOC - No Change 
+* Validation of new Dynamic Links
+* Number of pending alerts in DMT 
+* Artifacts Coverage Variation %
+* Empty Transaction Variation %
+* Technologies not interacting with others (Orphan Technologies)
