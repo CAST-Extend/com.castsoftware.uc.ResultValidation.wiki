@@ -154,3 +154,8 @@ Note that there is also a file names config.properties. It defines the threshold
 * Artifacts Coverage Variation %
 * Empty Transaction Variation %
 * Technologies not interacting with others (Orphan Technologies)
+
+
+#### Version 1.0.5
+- Removed the Delta Data function check
+* Added Artifact Coverage checks detail report again
