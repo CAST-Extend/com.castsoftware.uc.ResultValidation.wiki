@@ -159,3 +159,11 @@ Note that there is also a file names config.properties. It defines the threshold
 #### Version 1.0.5
 - Removed the Delta Data function check
 * Added Artifact Coverage checks detail report again
+
+#### Version 1.0.6
+- Fixed some issue related to checks and performance also
+* Added 3 features 
+To use this feature need to set the parameter inside the config.property file
+   1. Default Checks and Details report (ChkFlag=Y)
+   2. Only Check report (ChkFlag= and rptFlag=)
+   3. Only detail report (rptFlag=Y)
